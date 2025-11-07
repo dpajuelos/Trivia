@@ -1,0 +1,30 @@
+{
+  "name": "HUARAZ 404 NOT FOUND - Trivia de Ciberseguridad",
+  "short_name": "Huaraz404",
+  "description": "Trivia interactiva para la conferencia de ciberseguridad HUARAZ 404 NOT FOUND",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#00d4ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["education", "games", "security"],
+  "lang": "es",
+  "dir": "ltr"
+}

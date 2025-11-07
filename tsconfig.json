@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "es2018",
+    "useDefineForClassFields": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "jsx": "react-jsx",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["vite/client"],
+
+    "baseUrl": "./resources/js",
+    "paths": {
+      "@/*": ["*"],
+      "@Components/*": ["Components/*"],
+      "@Pages/*": ["Pages/*"],
+      "@Layouts/*": ["Components/Layouts/*"],
+      "@UI/*": ["Components/UI/*"]
+    }
+  },
+  "include": ["resources/js/**/*"],
+  "exclude": ["node_modules", "vendor", "public"]
+}
